@@ -24,7 +24,7 @@
 > }
 > ```
 
-**返回结果：**`com.imhanjie.v2ex.api.model.TopicItem`
+**返回结果：**[com.imhanjie.v2ex.api.model.TopicItem](https://github.com/imhanjie/android-v2ex-api/blob/master/library/src/main/java/com/imhanjie/v2ex/api/model/TopicItem.kt)
 
 ``` json
 {
