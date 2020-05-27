@@ -34,8 +34,8 @@
       "id": 675790,	// 主题 id
       "isTop": false,	// 是否为置顶
       "latestReplyTime": "26 分钟前",	// 最新回复时间
-      "nodeName": "life",	// 所属节点
-      "nodeTitle": "生活",	// 所属节点
+      "nodeName": "life",	// 所属节点 name
+      "nodeTitle": "生活",	// 所属节点 title
       "replies": 23,	// 回复数
       "title": "你有用钱解决不了的烦心事吗？",	// 主题标题
       "userAvatar": "https://cdn.v2ex.com/gravatar/b4a8bd619a6e7654f40183c38a096df7?s\u003d48\u0026d\u003dretro",	// 主题创建人头像
